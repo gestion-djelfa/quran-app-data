@@ -5,3 +5,10 @@
   { "code": "31", "name_ar": "وهران", "lat": 35.6971, "lng": -0.6308, "timezone": "Africa/Algiers" },
   { "code": "25", "name_ar": "قسنطينة", "lat": 36.3650, "lng": 6.6147, "timezone": "Africa/Algiers" }
 ]
+[
+  { "code": "01", "name_ar": "أدرار", "lat": 27.8743, "lng": -0.2939 },
+  { "code": "16", "name_ar": "الجزائر", "lat": 36.7538, "lng": 3.0588 },
+  { "code": "17", "name_ar": "الجلفة", "lat": 34.6728, "lng": 3.2630 },
+  { "code": "25", "name_ar": "قسنطينة", "lat": 36.3650, "lng": 6.6147 },
+  { "code": "31", "name_ar": "وهران", "lat": 35.6971, "lng": -0.6308 }
+]
